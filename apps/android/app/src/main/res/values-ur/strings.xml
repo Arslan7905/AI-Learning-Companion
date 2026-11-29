@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اے آئی لرننگ کمپینین</string>
+    <string name="foundation_title">بہتر سیکھنے کے لیے ایک نئی شروعات</string>
+    <string name="foundation_body">منصوبے کی ابتدائی بنیاد دیکھیں۔ فراہم کردہ آزمائشی اکاؤنٹس ترقیاتی ورژن میں نجی ورک اسپیسز کا انتظام کر سکتے ہیں۔</string>
+    <string name="scope_action">ابتدائی بنیاد کی تفصیل پڑھیں</string>
+    <string name="scope_title">ابتدائی بنیاد کی تفصیل</string>
+    <string name="scope_body">اسٹوڈنٹ اور پروفیشنل موڈ ایک ہی اکاؤنٹ استعمال کریں گے۔ سہولتیں صرف منظور شدہ مراحل میں بنائی جائیں گی۔ ابھی مائیکروفون، ڈیٹا جمع کرنے یا کلاؤڈ پروسیسنگ کا کام شامل نہیں ہے۔</string>
+    <string name="back_action">ابتدائی صفحے پر واپس جائیں</string>
+    <string name="environment_label">ماحول: %1$s</string>
+    <string name="error_title">یہ منظر کھولا نہیں جا سکا</string>
+    <string name="retry_action">دوبارہ کوشش کریں</string>
+</resources>

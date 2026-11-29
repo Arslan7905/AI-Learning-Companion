@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accounts_signin">سائن اِن کریں</string>
+    <string name="accounts_signout">سائن آؤٹ کریں</string>
+    <string name="accounts_keycloak">Keycloak پر جائیں</string>
+    <string name="accounts_test_only">Keycloak کا فراہم کردہ آزمائشی اکاؤنٹ استعمال کریں۔ رسائی کے لیے منصوبے کے منتظم سے رابطہ کریں۔</string>
+    <string name="accounts_unconfigured">مقامی آزمائشی سائن اِن دستیاب نہیں ہے۔</string>
+    <string name="accounts_signin_cancelled">سائن اِن منسوخ یا نامکمل رہا۔ دوبارہ کوشش کریں۔</string>
+    <string name="accounts_signin_failed">سائن اِن مکمل نہیں ہو سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="accounts_unavailable">اکاؤنٹ کی خدمت دستیاب نہیں ہے۔ دوبارہ کوشش کریں۔</string>
+    <string name="accounts_workspace_unavailable">یہ ورک اسپیس دستیاب نہیں ہے۔</string>
+    <string name="accounts_expired">آپ کا سیشن ختم ہو گیا ہے۔ جاری رکھنے کے لیے دوبارہ سائن اِن کریں۔</string>
+    <string name="accounts_signed_out">آپ سائن آؤٹ ہو گئے ہیں۔</string>
+    <string name="accounts_signed_out_local">آپ اس آلے پر سائن آؤٹ ہو گئے ہیں۔ Keycloak سے سائن آؤٹ کی تصدیق نہیں ہو سکی۔</string>
+    <string name="accounts_signout_unconfirmed">سائن آؤٹ کی تصدیق نہیں ہو سکی۔ ایپ بند کریں اور سہولت دستیاب ہونے پر دوبارہ کوشش کریں۔</string>
+    <string name="accounts_invalid_name">ورک اسپیس کا نام ۱ سے ۱۰۰ حروف تک درج کریں۔</string>
+    <string name="accounts_invalid">درج کردہ معلومات چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="accounts_saved">تبدیلیاں محفوظ ہو گئیں۔</string>
+    <string name="accounts_created">ورک اسپیس بن گئی۔</string>
+    <string name="accounts_switched">فعال ورک اسپیس بدل گئی۔</string>
+    <string name="accounts_workspaces">ورک اسپیسز</string>
+    <string name="accounts_profile">اکاؤنٹ</string>
+    <string name="accounts_active_workspace">فعال ورک اسپیس: %1$s</string>
+    <string name="accounts_no_workspaces">اس صفحے پر ورک اسپیس نہیں ہے۔</string>
+    <string name="accounts_select_workspace">فعال بنائیں</string>
+    <string name="accounts_active">فعال</string>
+    <string name="accounts_close">بند کریں</string>
+    <string name="accounts_rename">نام بدلیں</string>
+    <string name="accounts_save_name">نام محفوظ کریں</string>
+    <string name="accounts_first_page">پہلا صفحہ</string>
+    <string name="accounts_next_page">اگلا صفحہ</string>
+    <string name="accounts_create_private">نجی ورک اسپیس بنائیں</string>
+    <string name="accounts_create">ورک اسپیس بنائیں</string>
+    <string name="accounts_workspace_name">ورک اسپیس کا نام</string>
+    <string name="accounts_account_id">اکاؤنٹ آئی ڈی: %1$s</string>
+    <string name="accounts_app_language">ایپ کی زبان</string>
+    <string name="accounts_output_language">نتائج کی طے شدہ زبان</string>
+    <string name="accounts_timezone">ٹائم زون</string>
+    <string name="accounts_timezone_example">مثال: Asia/Karachi</string>
+    <string name="accounts_save_preferences">ترجیحات محفوظ کریں</string>
+    <string name="accounts_usage_unavailable">اس مرحلے میں اسٹوریج اور سنک کے استعمال کی تفصیل دستیاب نہیں ہے۔</string>
+</resources>

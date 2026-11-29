@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Learning Companion</string>
+    <string name="foundation_title">A clear beginning for better learning.</string>
+    <string name="foundation_body">Explore the project foundation. Provisioned test accounts can manage private workspaces in the development build.</string>
+    <string name="scope_action">Read foundation notes</string>
+    <string name="scope_title">Foundation notes</string>
+    <string name="scope_body">Student and Professional Mode will share one account. Features will be built only in their approved phases. No microphone access, data collection or cloud processing is implemented here.</string>
+    <string name="back_action">Return to overview</string>
+    <string name="environment_label">Environment: %1$s</string>
+    <string name="error_title">This view could not be loaded</string>
+    <string name="retry_action">Try again</string>
+</resources>

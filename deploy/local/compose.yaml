@@ -1,0 +1,21 @@
+# Optional isolated local PostgreSQL. No existing Windows database is modified.
+services:
+  postgres:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_DB: companion_foundation
+      POSTGRES_USER: companion_dev
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a local development password in ignored .env}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - foundation_postgres:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U companion_dev -d companion_foundation"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: "no"
+
+volumes:
+  foundation_postgres:

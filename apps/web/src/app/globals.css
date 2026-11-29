@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #0f172a;
+  --color-muted: #475569;
+  --color-brand: #4338ca;
+  --color-canvas: #f8fafc;
+  --font-sans: Arial, "Noto Sans Arabic", sans-serif;
+}
+
+:root { color-scheme: light; }
+body { margin: 0; background: #f8fafc; color: #0f172a; }
+::selection { background: #e0e7ff; }
+a, button { touch-action: manipulation; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 5px;
+  border-radius: 4px;
+}
+.skip-link { position: absolute; inset-inline-start: 1rem; top: -5rem; z-index: 10; }
+.skip-link:focus { top: 1rem; background: white; padding: 1rem; }
+@layer components {
+  .account-card { @apply rounded-2xl border border-indigo-100 bg-white p-5 sm:p-7; }
+  .account-label { @apply grid gap-1.5 text-sm font-semibold; }
+  .account-input { @apply min-h-11 w-full min-w-0 rounded-lg border border-slate-400 bg-white px-3 py-2 font-normal; }
+  .account-input:focus-visible { @apply outline-2 outline-offset-2 outline-indigo-700; }
+  .account-button, .account-secondary { @apply min-h-11 w-fit rounded-lg px-4 py-2 text-sm font-semibold disabled:opacity-60; }
+  .account-button { @apply bg-brand text-white hover:bg-indigo-800; }
+  .account-secondary { @apply border border-indigo-300 bg-white text-brand hover:bg-indigo-50; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; }
+}

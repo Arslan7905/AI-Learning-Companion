@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accounts_signin">Sign in</string>
+    <string name="accounts_signout">Sign out</string>
+    <string name="accounts_keycloak">Continue to Keycloak</string>
+    <string name="accounts_test_only">Use a provisioned Keycloak test account. Ask the project maintainer for access.</string>
+    <string name="accounts_unconfigured">Local test sign-in is unavailable.</string>
+    <string name="accounts_signin_cancelled">Sign-in was cancelled or interrupted. Try again.</string>
+    <string name="accounts_signin_failed">Sign-in could not be completed. Try again.</string>
+    <string name="accounts_unavailable">Account service unavailable. Try again.</string>
+    <string name="accounts_workspace_unavailable">This workspace is unavailable.</string>
+    <string name="accounts_expired">Your session ended. Sign in again to continue.</string>
+    <string name="accounts_signed_out">You signed out.</string>
+    <string name="accounts_signed_out_local">You signed out on this device. Keycloak sign-out could not be confirmed.</string>
+    <string name="accounts_signout_unconfirmed">Sign-out could not be confirmed. Close the app and try again when the service is available.</string>
+    <string name="accounts_invalid_name">Enter a workspace name of 1 to 100 characters.</string>
+    <string name="accounts_invalid">Check the entered values and try again.</string>
+    <string name="accounts_saved">Changes saved.</string>
+    <string name="accounts_created">Workspace created.</string>
+    <string name="accounts_switched">Active workspace changed.</string>
+    <string name="accounts_workspaces">Workspaces</string>
+    <string name="accounts_profile">Account</string>
+    <string name="accounts_active_workspace">Active workspace: %1$s</string>
+    <string name="accounts_no_workspaces">No workspaces to show on this page.</string>
+    <string name="accounts_select_workspace">Set active</string>
+    <string name="accounts_active">Active</string>
+    <string name="accounts_close">Close</string>
+    <string name="accounts_rename">Rename</string>
+    <string name="accounts_save_name">Save name</string>
+    <string name="accounts_first_page">First page</string>
+    <string name="accounts_next_page">Next page</string>
+    <string name="accounts_create_private">Create a private workspace</string>
+    <string name="accounts_create">Create workspace</string>
+    <string name="accounts_workspace_name">Workspace name</string>
+    <string name="accounts_account_id">Account ID: %1$s</string>
+    <string name="accounts_app_language">App language</string>
+    <string name="accounts_output_language">Default output language</string>
+    <string name="accounts_timezone">Timezone</string>
+    <string name="accounts_timezone_example">Example: Asia/Karachi</string>
+    <string name="accounts_save_preferences">Save preferences</string>
+    <string name="accounts_usage_unavailable">Storage and sync usage are unavailable in this phase.</string>
+</resources>

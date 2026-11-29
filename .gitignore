@@ -1,0 +1,72 @@
+# Secrets: templates remain visible. Never rely on ignore rules as a secret scan.
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+**/.secrets/
+*.jks
+*.keystore
+
+# Python caches, virtual environments and generated packaging artifacts.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+/backend/build/
+/backend/dist/
+
+# Node/Web dependencies and generated output.
+node_modules/
+/apps/web/.next/
+/apps/web/out/
+/apps/web/dist/
+/apps/web/.turbo/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Android/Gradle local state and generated output. Track future wrapper files.
+.gradle/
+.kotlin/
+/apps/android/**/build/
+/apps/android/local.properties
+/apps/android/captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific IDE state; shared editor settings may be tracked deliberately.
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.vscode/*.local.json
+*.suo
+*.user
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Runtime data: databases/media/uploads/logs belong here, never in source/fixtures.
+**/.local-data/
+/local-data/
+/backend/uploads/
+/backend/logs/
+/tmp/
+
+# Generated test results; real tests, fixtures and approved reports remain visible.
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+test-results/
+playwright-report/
+
+# Next.js generates route declarations before build and type checking.
+/apps/web/next-env.d.ts
