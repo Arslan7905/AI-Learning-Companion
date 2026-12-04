@@ -7,6 +7,8 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.ailearningcompanion.foundation.BuildConfig
 import com.ailearningcompanion.foundation.R
+import com.ailearningcompanion.foundation.recording.CaptureMode
+import com.ailearningcompanion.foundation.recording.CaptureService
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
@@ -138,6 +140,18 @@ internal class AccountViewModel(application: Application) : AndroidViewModel(app
     fun firstPage() = runRequest { cursor = null; reload() }
     fun nextPage(next: String) = runRequest { cursor = next; reload() }
 
+    suspend fun <T> libraryRequest(workspace: String, request: suspend (String) -> T): T {
+        if (screen.value.data?.active?.id != workspace) throw ApiFailure(409)
+        try {
+            return request(accessToken())
+        } catch (error: Exception) {
+            if (error is SignInRequired || (error is ApiFailure && requiresSignIn(error.status))) {
+                handleError(error)
+            }
+            throw error
+        }
+    }
+
     fun preferences(locale: String, output: String, timezone: String) = runRequest {
         api.preferences(accessToken(), locale, output, timezone)
         reload(R.string.accounts_saved)
@@ -254,6 +268,10 @@ internal class AccountViewModel(application: Application) : AndroidViewModel(app
     }
 
     private suspend fun forget() {
+        val capture = CaptureService.state.value
+        if (capture != null && capture.mode != CaptureMode.DONE) {
+            CaptureService.control(getApplication(), CaptureMode.SAVING)
+        }
         authState = null
         persistedRefresh = null
         cursor = null

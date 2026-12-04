@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
     <application
         android:name=".CompanionApplication"
         android:allowBackup="false"
@@ -11,6 +16,8 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Companion"
         android:usesCleartextTraffic="false">
+        <service android:name=".recording.CaptureService" android:exported="false"
+            android:foregroundServiceType="microphone" />
         <activity android:name="net.openid.appauth.RedirectUriReceiverActivity"
             android:enabled="${oidcEnabled}" android:exported="true" tools:node="replace">
             <intent-filter>

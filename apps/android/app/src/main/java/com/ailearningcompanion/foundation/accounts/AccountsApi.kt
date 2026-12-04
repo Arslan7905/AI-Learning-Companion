@@ -58,8 +58,9 @@ internal class AccountsApi(private val baseUrl: String = BuildConfig.API_BASE_UR
         }
     }
 
-    private suspend fun request(
+    suspend fun request(
         method: String, path: String, token: String, body: JSONObject? = null, creationKey: String? = null,
+        revision: Int? = null, confirmDelete: Boolean = false,
     ) =
         withContext(Dispatchers.IO) {
             val connection = connection(baseUrl + path)
@@ -68,6 +69,8 @@ internal class AccountsApi(private val baseUrl: String = BuildConfig.API_BASE_UR
                 connection.setRequestProperty("Authorization", "Bearer $token")
                 connection.setRequestProperty("Accept", "application/json")
                 if (creationKey != null) connection.setRequestProperty("Idempotency-Key", creationKey)
+                if (revision != null) connection.setRequestProperty("If-Match", "\"$revision\"")
+                if (confirmDelete) connection.setRequestProperty("X-Confirm-Delete", "yes")
                 if (body != null) {
                     connection.doOutput = true
                     connection.setRequestProperty("Content-Type", "application/json")
@@ -75,7 +78,8 @@ internal class AccountsApi(private val baseUrl: String = BuildConfig.API_BASE_UR
                 }
                 val status = connection.responseCode
                 if (status !in 200..299) throw ApiFailure(status)
-                JSONObject(connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() })
+                if (status == 204) JSONObject()
+                else JSONObject(connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() })
             } finally {
                 connection.disconnect()
             }

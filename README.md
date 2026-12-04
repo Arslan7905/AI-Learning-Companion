@@ -2,7 +2,7 @@
 
 An international AI learning and productivity companion for Student Mode and Professional Mode. Initial platforms are native Android and Web, with English and Urdu; iOS is planned later.
 
-Current assignment is development-only account and private workspace management. See [Phase 04 local setup](Development-Planning/PHASE_04_LOCAL_IDENTITY.md) and the [Phase 04 completion report](Reports/PHASE_04_COMPLETION_REPORT.md) for the test-account environment and verification.
+The development library adds private courses and lectures to the Phase 4 test-account environment. See the [Phase 05 local setup](Development-Planning/PHASE_05_LOCAL_LIBRARY.md) and the [Phase 05 completion report](Reports/PHASE_05_COMPLETION_REPORT.md).
 
 ## Current assignment and phase naming
 

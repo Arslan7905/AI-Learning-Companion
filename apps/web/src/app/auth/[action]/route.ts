@@ -1,6 +1,6 @@
 import { createHash, randomBytes } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
-import { accountApi, identitySettings, secureCookie, sessionCookie, transactionCookie } from "@/lib/accounts";
+import { accountApi, identitySettings, secureCookie, sessionChangeCookie, sessionCookie, transactionCookie } from "@/lib/accounts";
 
 type Context = { params: Promise<{ action: string }> };
 type Transaction = { state: string; verifier: string; nonce: string; deadline: number };
@@ -67,6 +67,7 @@ export async function POST(request: NextRequest, context: Context) {
     const response = next(settings.origin, "/sign-in?notice=" + notice);
     clear(response, sessionCookie);
     clear(response, transactionCookie);
+    response.cookies.set(sessionChangeCookie, random(), { ...secureCookie, httpOnly: false, maxAge: 300 });
     return response;
   }
   return new Response(null, { status: 404 });
@@ -95,5 +96,6 @@ export async function GET(request: NextRequest, context: Context) {
   const response = next(settings.origin, "/workspaces");
   clear(response, transactionCookie);
   response.cookies.set(sessionCookie, created.session, { ...secureCookie, maxAge: created.max_age });
+  response.cookies.set(sessionChangeCookie, random(), { ...secureCookie, httpOnly: false, maxAge: created.max_age });
   return response;
 }

@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { accountCopy, type AccountLocale } from "@/lib/account-copy";
+import { learningCopy } from "@/lib/learning-copy";
 
 export function AccountNavigation({ locale = "en" }: { locale?: AccountLocale }) {
   const copy = accountCopy(locale);
   return (
     <nav aria-label={copy.navigation} className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm font-semibold">
+      <Link href="/courses" className="text-brand underline">{learningCopy(locale).courses}</Link>
       <Link href="/workspaces" className="text-brand underline">{copy.workspaces}</Link>
       <Link href="/account" className="text-brand underline">{copy.account}</Link>
       <form action="/auth/sign-out" method="post">

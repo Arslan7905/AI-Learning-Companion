@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 
 export const sessionCookie = "__Host-companion-session";
 export const transactionCookie = "__Host-companion-signin";
+export { sessionChangeCookie } from "./recording/session";
 export const secureCookie = { httpOnly: true, secure: true, sameSite: "lax", path: "/" } as const;
 
 export type Profile = {

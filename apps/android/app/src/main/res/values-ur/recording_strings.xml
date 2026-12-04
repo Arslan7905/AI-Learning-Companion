@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recording_heading">ریکارڈنگز</string>
+    <string name="recording_title">ریکارڈنگ کا عنوان</string>
+    <string name="recording_channel">مائیکروفون ریکارڈنگ</string>
+    <string name="recording_local_help">آواز اسی آلے پر رہتی ہے۔ ریکارڈنگ کے دوران Android اطلاع دکھاتا ہے۔</string>
+    <string name="recording_consent">مجھے یہ سیشن ریکارڈ کرنے کی اجازت ہے۔</string>
+    <string name="recording_start">ریکارڈنگ شروع کریں</string>
+    <string name="recording_starting">شروع ہو رہی ہے</string>
+    <string name="recording_active">ریکارڈ ہو رہا ہے</string>
+    <string name="recording_other_active">ایک اور ریکارڈنگ جاری ہے۔ اسے لیکچر یا اطلاع سے روکیں۔</string>
+    <string name="recording_paused">ریکارڈنگ رکی ہوئی ہے</string>
+    <string name="recording_saving">محفوظ ہو رہی ہے</string>
+    <string name="recording_pause">روکیں</string>
+    <string name="recording_resume">جاری رکھیں</string>
+    <string name="recording_stop">ختم کریں اور دیکھیں</string>
+    <string name="recording_duration">محفوظ آواز (سیکنڈ): %1$d</string>
+    <string name="recording_review">ریکارڈنگ کا جائزہ</string>
+    <string name="recording_play">چلائیں</string>
+    <string name="recording_save">ریکارڈنگ محفوظ کریں</string>
+    <string name="recording_saved">اس آلے پر محفوظ ہے۔</string>
+    <string name="recording_discard">حذف کریں</string>
+    <string name="recording_export">آواز برآمد کریں</string>
+    <string name="recording_exported">آواز برآمد ہو گئی۔</string>
+    <string name="recording_confirm">کیا اس آلے سے یہ ریکارڈنگ اور اس کی آواز حذف کریں؟</string>
+    <string name="recording_history">ریکارڈنگ کی فہرست</string>
+    <string name="recording_empty">اس آلے پر کوئی ریکارڈنگ نہیں۔</string>
+    <string name="recording_recover">بحال کریں: %1$s</string>
+    <string name="recording_retention">بعد میں پروسیسنگ پر مکمل متن رکھیں</string>
+    <string name="recording_later">بعد میں فیصلہ کریں</string>
+    <string name="recording_keep">رکھیں</string>
+    <string name="recording_omit">نہ رکھیں</string>
+    <string name="recording_interrupted">ریکارڈنگ میں خلل آیا۔ محفوظ آواز کا جائزہ لیں۔</string>
+    <string name="recording_damaged">کچھ آواز غائب ہے، خراب ہے یا چل نہیں سکی۔</string>
+    <string name="recording_empty_audio">اس ریکارڈنگ میں چلانے کے قابل آواز نہیں۔</string>
+    <string name="recording_mic_error">مائیکروفون دستیاب نہیں یا اجازت نہیں ہے۔ اجازت دیکھ کر دوبارہ کوشش کریں۔</string>
+    <string name="recording_storage_error">مقامی اسٹوریج استعمال نہیں ہو سکی۔ پہلے سے محفوظ آواز موجود ہے۔</string>
+    <string name="recording_notifications">شروع کرنے سے پہلے ریکارڈنگ کی اطلاع کی اجازت دیں۔</string>
+    <string name="recording_pending_metadata">آواز مقامی طور پر محفوظ ہے۔ تفصیلات درج کرنے کے لیے دوبارہ محفوظ کریں۔</string>
+</resources>

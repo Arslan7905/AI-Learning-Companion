@@ -1,8 +1,17 @@
 from datetime import date, datetime
 from uuid import UUID, uuid4
 
-from sqlalchemy import CheckConstraint, Date, DateTime, ForeignKey, ForeignKeyConstraint
-from sqlalchemy import Index, String, UniqueConstraint, func
+from sqlalchemy import (
+    CheckConstraint,
+    Date,
+    DateTime,
+    ForeignKey,
+    ForeignKeyConstraint,
+    Index,
+    String,
+    UniqueConstraint,
+    func,
+)
 from sqlalchemy.dialects.postgresql import ARRAY
 from sqlalchemy.orm import Mapped, mapped_column
 
@@ -46,10 +55,13 @@ class Lecture(Entry, Base):
     __tablename__ = "lectures"
     __table_args__ = (
         ForeignKeyConstraint(
-            ["workspace_id", "course_id"], ["courses.workspace_id", "courses.id"],
-            name="fk_lectures_workspace_course", ondelete="RESTRICT",
+            ["workspace_id", "course_id"],
+            ["courses.workspace_id", "courses.id"],
+            name="fk_lectures_workspace_course",
+            ondelete="RESTRICT",
         ),
         UniqueConstraint("course_id", "creation_key", name="uq_lectures_creation"),
+        UniqueConstraint("workspace_id", "course_id", "id", name="uq_lectures_ancestry"),
         CheckConstraint("length(btrim(title)) > 0", name="ck_lectures_title"),
         CheckConstraint("display_number BETWEEN 1 AND 99999", name="ck_lectures_number"),
         CheckConstraint("revision >= 1", name="ck_lectures_revision"),

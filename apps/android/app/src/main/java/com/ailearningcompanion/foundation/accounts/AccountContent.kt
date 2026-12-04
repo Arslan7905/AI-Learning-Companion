@@ -37,6 +37,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import com.ailearningcompanion.foundation.R
+import com.ailearningcompanion.foundation.learning.LibraryContent
 import java.util.Locale
 
 @Composable
@@ -97,11 +98,17 @@ private fun WorkspaceAndProfile(model: AccountViewModel, state: AccountScreen, d
     val account = data.account
     val enabled = !state.busy
     var showProfile by remember(account.id) { mutableStateOf(false) }
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+    var showLibrary by remember(account.id, data.active.id) { mutableStateOf(false) }
+    if (showLibrary) {
+        LibraryContent(model, account.id, data.active) { showLibrary = false }
+        return
+    }
+    androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         TextButton(onClick = { showProfile = !showProfile }) {
             Text(stringResource(if (showProfile) R.string.accounts_workspaces else R.string.accounts_profile))
         }
         TextButton(onClick = model::signOut, enabled = enabled) { Text(stringResource(R.string.accounts_signout)) }
+        TextButton(onClick = { showLibrary = true }, enabled = enabled) { Text(stringResource(R.string.library_courses)) }
     }
     if (showProfile) {
         Profile(model, account, enabled)

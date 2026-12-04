@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recording_heading">Recordings</string>
+    <string name="recording_title">Recording title</string>
+    <string name="recording_channel">Microphone recording</string>
+    <string name="recording_local_help">Audio stays on this device. Android shows a notification while capture is active.</string>
+    <string name="recording_consent">I have permission to record this session.</string>
+    <string name="recording_start">Start recording</string>
+    <string name="recording_starting">Starting</string>
+    <string name="recording_active">Recording</string>
+    <string name="recording_other_active">Another recording is open. Use its lecture or the notification to stop it.</string>
+    <string name="recording_paused">Recording paused</string>
+    <string name="recording_saving">Saving</string>
+    <string name="recording_pause">Pause</string>
+    <string name="recording_resume">Resume</string>
+    <string name="recording_stop">Stop and review</string>
+    <string name="recording_duration">Saved audio (seconds): %1$d</string>
+    <string name="recording_review">Recording review</string>
+    <string name="recording_play">Play</string>
+    <string name="recording_save">Save recording</string>
+    <string name="recording_saved">Saved on this device.</string>
+    <string name="recording_discard">Discard</string>
+    <string name="recording_export">Export audio</string>
+    <string name="recording_exported">Audio exported.</string>
+    <string name="recording_confirm">Remove this recording and its audio from this device?</string>
+    <string name="recording_history">Recording history</string>
+    <string name="recording_empty">No recordings on this device.</string>
+    <string name="recording_recover">Recover: %1$s</string>
+    <string name="recording_retention">Keep full transcript if processed later</string>
+    <string name="recording_later">Decide later</string>
+    <string name="recording_keep">Keep</string>
+    <string name="recording_omit">Do not keep</string>
+    <string name="recording_interrupted">Recording interrupted. Review the audio that was saved.</string>
+    <string name="recording_damaged">Some audio is missing, damaged or could not be played.</string>
+    <string name="recording_empty_audio">There is no playable audio in this recording.</string>
+    <string name="recording_mic_error">The microphone is unavailable or blocked. Check permissions and try again.</string>
+    <string name="recording_storage_error">Could not use local storage. Previously saved audio is kept.</string>
+    <string name="recording_notifications">Allow the recording notification before starting.</string>
+    <string name="recording_pending_metadata">Audio is saved locally. Retry Save to register its details.</string>
+</resources>

@@ -93,3 +93,18 @@ Component source locations: apps/web, apps/android, backend. Checks: scripts/che
 | --- | --- |
 | [PHASE_04_LOCAL_IDENTITY](Development-Planning/PHASE_04_LOCAL_IDENTITY.md) | Local-only Keycloak decision, clients, PostgreSQL setup, verification and unresolved identity policy |
 | [Phase 04 OpenAPI](contracts/openapi.phase4.json) | Implemented development account, session and private-workspace endpoints |
+
+## Phase 05 — Course and Lecture Management
+
+[Phase assignment](phase5.md) · [Phase 05 completion report](Reports/PHASE_05_COMPLETION_REPORT.md)
+
+| Document / artifact | Purpose |
+| --- | --- |
+| [PHASE_05_LOCAL_LIBRARY](Development-Planning/PHASE_05_LOCAL_LIBRARY.md) | Local setup, course and lecture behavior, and retention decisions |
+| [Phase 05 OpenAPI](contracts/openapi.phase5.json) | Implemented course and lecture endpoints with the existing account and workspace routes |
+
+## Phase 06 — Recording System
+
+[Phase assignment](phase6.md) · [Recording architecture and setup](Documentation/Architecture/PHASE_06_RECORDING.md) · [Phase 06 completion report](Reports/PHASE_06_COMPLETION_REPORT.md)
+
+[Phase 06 OpenAPI](contracts/openapi.phase6.json) describes the recording metadata endpoints.

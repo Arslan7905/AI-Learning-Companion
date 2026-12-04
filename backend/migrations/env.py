@@ -10,9 +10,13 @@ from companion_api.core.config import Settings
 from companion_api.db.base import Base
 from companion_api.db.session import Database
 from companion_api.modules.accounts import models as account_models
+from companion_api.modules.learning import models as learning_models
+from companion_api.modules.recordings import Recording
 
 target_metadata = Base.metadata
 assert account_models.User.metadata is target_metadata
+assert learning_models.Course.metadata is target_metadata
+assert Recording.metadata is target_metadata
 
 
 def run_sync_migrations(connection: Connection) -> None:

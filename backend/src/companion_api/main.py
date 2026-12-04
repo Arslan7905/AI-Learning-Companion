@@ -13,6 +13,8 @@ from starlette.responses import Response
 
 from companion_api.api.v1.accounts import router as accounts_router
 from companion_api.api.v1.health import router
+from companion_api.api.v1.learning import router as learning_router
+from companion_api.api.v1.recordings import router as recordings_router
 from companion_api.core.config import Settings
 from companion_api.core.logging import configure_logging
 from companion_api.core.problems import ApiProblem
@@ -100,6 +102,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     app.include_router(router, prefix="/v1")
     app.include_router(accounts_router, prefix="/v1")
+    app.include_router(learning_router, prefix="/v1")
+    app.include_router(recordings_router, prefix="/v1")
     return app
 
 

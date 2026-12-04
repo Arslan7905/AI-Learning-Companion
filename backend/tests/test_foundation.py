@@ -87,7 +87,14 @@ def test_invalid_configuration_hides_input_and_secret_repr() -> None:
 
 def test_database_lifecycle_without_connection() -> None:
     database = Database(settings())
-    assert set(Base.metadata.tables) == {"users", "workspaces", "web_sessions"}
+    assert set(Base.metadata.tables) == {
+        "users",
+        "workspaces",
+        "web_sessions",
+        "courses",
+        "lectures",
+        "recordings",
+    }
     assert asyncio.run(database.check()) is False
 
     async def unavailable_session() -> None:
